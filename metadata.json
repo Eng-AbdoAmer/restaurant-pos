@@ -1,0 +1,8 @@
+{
+  "name": "نظام إدارة المطعم المتكامل",
+  "description": "نظام متكامل لنقاط البيع (POS) يضم شاشات الكاشير، المطبخ، ولوحة تحكم المدير",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
